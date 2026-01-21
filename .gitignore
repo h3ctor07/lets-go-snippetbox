@@ -1,0 +1,17 @@
+# Binaries
+/tmp/
+/bin/
+*.exe
+
+# Air
+.air.toml
+
+# Go build artifacts
+*.out
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
